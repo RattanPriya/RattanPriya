@@ -1,6 +1,6 @@
 # Hi, I’m Priya 👋
 
-I build products at the intersection of AI agents, human judgment, and everyday workflows. I’m currently at Apple and based in San Francisco.
+I build products at the intersection of AI, marketplace optimization, human judgment, and everyday workflows. I’m currently a Group Product Manager at Microsoft AI and based in San Francisco.
 
 My recent work focuses on a question I find increasingly important:
 
@@ -28,6 +28,8 @@ A privacy-first newborn-care tracker with a web prototype and an Expo iOS implem
 
 ## What I’m exploring
 
+- Ranking, recommendations, bidding, and multi-objective optimization
+- Evaluation systems that connect offline model quality to user and marketplace outcomes
 - Evaluation systems that connect model behavior to real product decisions
 - Human-in-the-loop patterns for high-agency AI products
 - Proactive assistants that earn trust through context, control, and clear boundaries
